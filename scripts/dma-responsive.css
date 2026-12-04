@@ -1,0 +1,448 @@
+/* Responsive rules for Deepak Memorial Academy across Mobile (320px-809px),
+   Tablet (810px-1199px), Laptop (1200px-1439px), and Desktop (1440px+). */
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img,
+picture,
+video,
+iframe {
+  max-width: 100%;
+}
+
+a,
+button,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+/* 1. Fluid Framer root & sections instead of fixed 390/810/1200/1440px canvas widths */
+#main,
+#main > div,
+[data-framer-root] {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+}
+
+/* 2. Global Navbar (.framer-8315z) fluid across all devices */
+.framer-8315z.framer-epvch,
+.framer-8315z.framer-v-1imvklv.framer-epvch,
+.framer-8315z.framer-v-1a8ygpt.framer-epvch,
+.framer-8315z.framer-v-wdelvt.framer-epvch,
+.framer-8315z.framer-v-3fkcq2.framer-epvch {
+  width: 100% !important;
+  max-width: 100% !important;
+  left: 0 !important;
+  right: 0 !important;
+  box-sizing: border-box !important;
+}
+
+.framer-8315z .framer-1kmavi {
+  width: 100% !important;
+  max-width: 1440px !important;
+}
+
+.framer-8315z .framer-1kmavi .framer-13iyn47 {
+  width: auto !important;
+  min-width: 0 !important;
+}
+
+/* Comfortable laptop navbar spacing between 1200px and 1380px */
+@media (max-width: 1380px) and (min-width: 1200px) {
+  .framer-8315z.framer-epvch,
+  .framer-8315z.framer-v-1imvklv.framer-epvch,
+  .framer-8315z.framer-v-1a8ygpt.framer-epvch {
+    padding: 14px 36px !important;
+  }
+  .framer-8315z .framer-1m55s7i {
+    gap: 18px !important;
+  }
+}
+
+/* Tablet & Mobile Navbar (Phone Close / Phone Open variants) */
+@media (max-width: 1199.98px) {
+  .framer-8315z.framer-v-wdelvt.framer-epvch {
+    padding: calc(10px + env(safe-area-inset-top, 0px)) 20px 10px 20px !important;
+    height: calc(64px + env(safe-area-inset-top, 0px)) !important;
+    min-height: 64px !important;
+    max-height: calc(64px + env(safe-area-inset-top, 0px)) !important;
+    overflow: hidden !important;
+    background-color: rgb(251, 249, 240) !important;
+    box-shadow: 0 2px 10px rgba(8, 22, 70, 0.06) !important;
+  }
+  .framer-8315z.framer-v-3fkcq2.framer-epvch {
+    padding: calc(10px + env(safe-area-inset-top, 0px)) 20px 28px 20px !important;
+    height: auto !important;
+    max-height: 100dvh !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    background-color: rgb(251, 249, 240) !important;
+    box-shadow: 0 14px 34px rgba(8, 22, 70, 0.16) !important;
+  }
+  .framer-8315z .framer-1kmavi {
+    width: 100% !important;
+    align-items: stretch !important;
+  }
+  .framer-8315z .framer-1kmavi .framer-13iyn47,
+  .framer-8315z .framer-13iyn47 {
+    width: 100% !important;
+    min-width: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+  }
+  .framer-8315z .framer-cgggxx {
+    min-width: 0 !important;
+    max-width: calc(100% - 54px) !important;
+    flex: 1 1 auto !important;
+    justify-content: flex-start !important;
+  }
+  .framer-8315z .framer-1bes2uj-container {
+    flex: 0 0 44px !important;
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+    padding: 4px !important;
+  }
+}
+
+/* Android phone compact header */
+@media (max-width: 640px) {
+  .framer-8315z.framer-v-wdelvt.framer-epvch,
+  .framer-8315z.framer-v-3fkcq2.framer-epvch {
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+  }
+  .framer-8315z .framer-cgggxx img {
+    height: 32px !important;
+    width: auto !important;
+    flex-shrink: 0 !important;
+  }
+  .framer-8315z .framer-cgggxx span {
+    font-size: clamp(13px, 3.8vw, 15.5px) !important;
+    line-height: 1.2 !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+}
+
+/* 3. Constrain Framer subcomponents that have hardcoded desktop px widths */
+.framer-Ewg2r,
+.framer-NwvDJ,
+.framer-5yFTs,
+.framer-PavGF.framer-hctti4,
+.framer-KYYqf,
+.framer-tTqe0,
+.framer-32Pfm.framer-1g2bphe,
+.framer-32Pfm.framer-v-1sagp72.framer-1g2bphe,
+.framer-lFnlR .framer-10ig3uz-container {
+  max-width: 100% !important;
+}
+
+@media (max-width: 1199.98px) {
+  .framer-Ewg2r,
+  .framer-NwvDJ,
+  .framer-5yFTs,
+  .framer-PavGF.framer-hctti4,
+  .framer-32Pfm.framer-1g2bphe,
+  .framer-32Pfm.framer-v-1sagp72.framer-1g2bphe,
+  .framer-lFnlR .framer-10ig3uz-container {
+    width: 100% !important;
+  }
+  /* Tablet Hero spacing */
+  .framer-JDlNv .framer-okomez {
+    height: auto !important;
+    min-height: 0 !important;
+    position: relative !important;
+    top: unset !important;
+    padding: 96px 32px 44px 32px !important;
+  }
+  .framer-JDlNv .framer-1mo52hc,
+  #hero [data-framer-name="Kid Image"] {
+    width: 100% !important;
+    max-width: 480px !important;
+    height: auto !important;
+    aspect-ratio: 16 / 10 !important;
+  }
+  /* Constrain program wing images on tablets/phones */
+  .framer-B4zrr .framer-hwsqhq,
+  .framer-B4zrr .framer-11l65y5,
+  .framer-B4zrr .framer-1ef1rqy,
+  .framer-B4zrr .framer-1jny1d7 {
+    max-width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 4 / 3 !important;
+  }
+  /* Blog & Gallery multi-column grids become 2-col on tablet */
+  .framer-zLmtK .framer-1t0867c,
+  .framer-zLmtK .framer-455kpi {
+    grid-template-columns: repeat(2, minmax(50px, 1fr)) !important;
+  }
+}
+
+/* 4. Android Mobile & Small Viewport Refinements (<= 809.98px) */
+@media (max-width: 809.98px) {
+  /* Hero section clearance & proportions */
+  .framer-JDlNv .framer-okomez {
+    padding: 84px 16px 28px 16px !important;
+  }
+  .framer-JDlNv .framer-1oxtim0 {
+    width: 100% !important;
+    margin-top: 8px !important;
+  }
+  .framer-JDlNv .framer-1mo52hc,
+  #hero [data-framer-name="Kid Image"] {
+    width: 100% !important;
+    max-width: 440px !important;
+    height: auto !important;
+    aspect-ratio: 16 / 10 !important;
+    border-radius: 20px !important;
+    margin: 0 auto !important;
+  }
+  .framer-JDlNv .framer-14fluox {
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    gap: 10px !important;
+  }
+  .framer-JDlNv .framer-idlw79 {
+    flex-wrap: wrap !important;
+    gap: 14px 18px !important;
+  }
+  .framer-JDlNv .framer-segth-container,
+  .framer-JDlNv .framer-5fzal4-container {
+    flex: 1 1 135px !important;
+    min-width: 135px !important;
+    width: auto !important;
+    height: auto !important;
+  }
+
+  /* Activity, Programs, Campus & Pillar cards fluid on 320px-430px phones */
+  .framer-KYYqf,
+  .framer-tTqe0 {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 240px !important;
+    padding: 20px !important;
+  }
+  .framer-Ewg2r {
+    width: 100% !important;
+    padding: 20px !important;
+    border-radius: 22px !important;
+  }
+  .framer-B4zrr .framer-hwsqhq,
+  .framer-B4zrr .framer-11l65y5,
+  .framer-B4zrr .framer-1ef1rqy,
+  .framer-B4zrr .framer-1jny1d7 {
+    width: 100% !important;
+    aspect-ratio: 16 / 10 !important;
+  }
+
+  /* Fees Breakdown cards fluid on small phones */
+  .framer-NwvDJ,
+  .framer-5yFTs {
+    width: 100% !important;
+    padding: 18px 16px !important;
+  }
+  .framer-UyfIH .framer-1t6axuv {
+    padding: 96px 16px 48px 16px !important;
+  }
+
+  /* Filter tabs wrap neatly */
+  [data-framer-name*="Tab"],
+  [data-framer-name*="Filter"],
+  .framer-JDlNv .framer-v3w4m,
+  .framer-JDlNv .framer-14w1l5t {
+    flex-wrap: wrap !important;
+    max-width: 100% !important;
+  }
+
+  /* Gallery & Blog 1-col on phone */
+  .framer-zLmtK .framer-1t0867c,
+  .framer-zLmtK .framer-455kpi {
+    grid-template-columns: repeat(1, minmax(50px, 1fr)) !important;
+  }
+
+  /* Privacy Policy mobile header clearance below fixed navbar */
+  .framer-Qz5uY .framer-17vt1y7 {
+    padding: 92px 20px 36px 20px !important;
+  }
+
+  /* Parent Resources & Fees Breakdown top padding clearance on mobile */
+  .framer-lFnlR .framer-1geiwi5,
+  .framer-UyfIH .framer-1t6axuv {
+    padding-top: 116px !important;
+  }
+
+  /* Parent Resources exam timetable images remain uncropped on mobile */
+  .framer-lFnlR img[src*="Nursery-to-UKG"],
+  .framer-lFnlR img[src*="I-To-V"],
+  .framer-lFnlR img[src*="Middle-Class"] {
+    object-fit: contain !important;
+    background-color: #ffffff !important;
+    border-radius: 12px !important;
+  }
+
+  /* Programs key features bullets wrap cleanly without horizontal/vertical clipping */
+  .framer-B4zrr .framer-1o5jlgd,
+  .framer-B4zrr .framer-aqmyfy,
+  .framer-B4zrr .framer-1k8qjkv,
+  .framer-B4zrr .framer-1pyty5u {
+    height: auto !important;
+    overflow: visible !important;
+  }
+  .framer-PavGF.framer-hctti4,
+  .framer-PavGF .framer-1wkf046 {
+    height: auto !important;
+    min-height: 0 !important;
+    white-space: normal !important;
+    overflow: visible !important;
+  }
+
+  /* Forms: prevent Android Chrome zoom on focus (requires >=16px) & stack compact rows */
+  form,
+  form label {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+  form input,
+  form textarea,
+  form select {
+    font-size: 16px !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  form button,
+  form [type="submit"],
+  a[role="button"] {
+    min-height: 44px !important;
+  }
+  [data-framer-name="Email & Phone"] {
+    flex-direction: column !important;
+    gap: 14px !important;
+    width: 100% !important;
+  }
+
+  /* Contact & About Us Google Maps responsive height */
+  .framer-29W0Z .framer-18c9v5k {
+    height: auto !important;
+    min-height: 360px !important;
+  }
+  .framer-29W0Z .framer-opv9u6,
+  .framer-atGpH .framer-1nspk0w {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 340px !important;
+    padding: 16px !important;
+  }
+  .framer-29W0Z .framer-p9anik-container,
+  .framer-atGpH .framer-p9anik-container {
+    width: 100% !important;
+    height: 260px !important;
+    min-height: 260px !important;
+  }
+  iframe[title*="Google Maps"],
+  iframe[src*="maps"],
+  .framer-29W0Z .framer-opv9u6 iframe,
+  .framer-atGpH .framer-1nspk0w iframe {
+    width: 100% !important;
+    min-height: 260px !important;
+    height: 260px !important;
+    display: block !important;
+    border: 0 !important;
+    border-radius: 16px !important;
+  }
+
+  /* Footer & CTA Banner overrides (defeat hardcoded 390px/350px/75% phone rules) */
+  .framer-n47lF.framer-2mlb8n,
+  .framer-n47lF.framer-v-1wz16g3.framer-2mlb8n,
+  .framer-n47lF.framer-v-1o1eknr.framer-2mlb8n {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  .framer-n47lF .framer-tdrioh,
+  .framer-n47lF.framer-v-1wz16g3 .framer-tdrioh {
+    padding: 0 16px !important;
+    width: 100% !important;
+  }
+  .framer-n47lF .framer-dhpc42,
+  .framer-n47lF.framer-v-1wz16g3 .framer-dhpc42 {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    padding: 26px 18px !important;
+    gap: 22px !important;
+    border-radius: 26px !important;
+  }
+  .framer-n47lF .framer-eyayf8,
+  .framer-n47lF.framer-v-1wz16g3 .framer-eyayf8 {
+    width: 100% !important;
+    max-width: 100% !important;
+    right: unset !important;
+    bottom: unset !important;
+    top: unset !important;
+    left: unset !important;
+    border-radius: 16px !important;
+  }
+  .framer-n47lF.framer-v-1wz16g3 .framer-1o5mypz-container,
+  .framer-n47lF.framer-v-1wz16g3 .framer-1q1b95b-container {
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+  .framer-n47lF .framer-vuq2bp,
+  .framer-n47lF.framer-v-1wz16g3 .framer-vuq2bp,
+  .framer-n47lF.framer-v-1o1eknr .framer-vuq2bp {
+    height: auto !important;
+    min-height: 0 !important;
+    padding-bottom: 12px !important;
+  }
+  .framer-n47lF .framer-1k2me5 img {
+    height: 36px !important;
+  }
+  .framer-n47lF .framer-1k2me5 span {
+    font-size: clamp(14px, 4.2vw, 17px) !important;
+  }
+}
+
+/* Ultra-small Android phones (320px - 375px) */
+@media (max-width: 380px) {
+  .framer-JDlNv .framer-okomez {
+    padding: 78px 12px 24px 12px !important;
+  }
+  .framer-JDlNv .framer-kcrf1d,
+  .framer-JDlNv .framer-1ifo1f4,
+  .framer-JDlNv .framer-8mor2s {
+    padding: 26px 14px !important;
+    border-top-left-radius: 28px !important;
+    border-top-right-radius: 28px !important;
+  }
+  .framer-n47lF .framer-tdrioh,
+  .framer-n47lF.framer-v-1wz16g3 .framer-tdrioh {
+    padding: 0 12px !important;
+  }
+  .framer-n47lF .framer-dhpc42,
+  .framer-n47lF.framer-v-1wz16g3 .framer-dhpc42 {
+    padding: 22px 14px !important;
+  }
+}

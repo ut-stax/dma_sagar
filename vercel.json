@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "cleanUrls": true,
+  "headers": [
+    {
+      "source": "/(.*\\.html|/)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-store, no-cache, must-revalidate" }
+      ]
+    }
+  ],
+  "rewrites": [
+    { "source": "/api/reels", "destination": "/data/reels.json" },
+    { "source": "/about-us", "destination": "/subpages/about-us.html" },
+    { "source": "/programs", "destination": "/subpages/programs.html" },
+    { "source": "/admission", "destination": "/subpages/admission.html" },
+    { "source": "/parent-resources", "destination": "/subpages/parent-resources.html" },
+    { "source": "/contact", "destination": "/subpages/contact.html" },
+    { "source": "/fees-breakdown", "destination": "/subpages/fees-breakdown.html" },
+    { "source": "/gallery", "destination": "/subpages/gallery.html" },
+    { "source": "/testimonials", "destination": "/subpages/testimonials.html" },
+    { "source": "/book-a-tour", "destination": "/subpages/book-a-tour.html" },
+    { "source": "/privacy-policy", "destination": "/subpages/privacy-policy.html" },
+    { "source": "/blog", "destination": "/subpages/blog.html" },
+    { "source": "/blog/:slug", "destination": "/subpages/blog_:slug.html" }
+  ]
+}
